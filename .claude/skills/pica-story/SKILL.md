@@ -25,9 +25,13 @@ Hard rules in both modes:
 
 ## 1. Read the issue and the rules
 
+Use `gh api` (REST) for every GitHub call. The claude.ai cloud sessions' GitHub proxy blocks GraphQL, and
+`gh pr …`, `gh issue …` and `gh repo view` use it; REST works everywhere (cloud, Actions, local).
+
 ```bash
-gh repo view --json nameWithOwner -q .nameWithOwner          # owner/repo from the git remote
-gh issue view <n> --comments --json number,title,body,labels,comments,url
+repo=$(git remote get-url origin | sed -E 's#(\.git)?$##; s#.*github\.com[:/]##')   # owner/repo
+gh api "repos/$repo/issues/<n>" --jq '{number,title,body,labels:[.labels[].name],url:.html_url}'
+gh api "repos/$repo/issues/<n>/comments" --jq '.[] | {user:.user.login, body}'
 ```
 
 Accept a number, `#n` or a full issue URL (an issue in another repo than the current one: stop and say so).
@@ -65,7 +69,7 @@ Then:
 ## 3. Analyse and plan
 
 Check for work in flight first: open PRs and branches touching the same area
-(`gh pr list --search <term>`, `git log --all --oneline -S <Term>`).
+(`gh api "search/issues?q=repo:$repo+is:pr+<term>" --jq '.items[].title'`, `git log --all --oneline -S <Term>`).
 
 Scale the team to the issue:
 
@@ -148,7 +152,7 @@ agreement rule 7). Write down: spec file, test title, the criterion it encodes, 
 - **In the Pica.E2E repo itself:** have `e2e-automation-tester` write and run it (brief: criteria verbatim,
   changed paths, target).
 - **From a product repo, interactive:** propose the follow-up and create it when the maintainer agrees
-  (`gh issue create -R ProjectPICA/Pica.E2E`); the spec is pushed and run once the change is on TST.
+  (`gh api repos/ProjectPICA/Pica.E2E/issues -f title=… -f body=…`); the spec is pushed and run once the change is on TST.
 - **Unattended:** list it in the PR under *Follow-ups* as an issue to create in `ProjectPICA/Pica.E2E`.
 
 A change with nothing visible says so in one line, with the reason.
@@ -174,7 +178,8 @@ says so in one line.
 3. Open the PR (draft if anything in *Not verified* blocks a criterion or scope is unfinished):
 
 ```bash
-gh pr create --base main --head agent/<n>-<slug> --title "<what was done>" --body "$(cat <<'EOF'
+gh api "repos/$repo/pulls" -f base=main -f head=agent/<n>-<slug> -F draft=<true|false> \
+  -f title="<what was done>" --jq .html_url -f body="$(cat <<'EOF'
 Closes #<n>
 
 ## Summary
@@ -202,7 +207,7 @@ EOF
 ```
 
    No rationale, no implementation narrative, no checkbox lists. Drop an empty section.
-4. `gh issue comment <n> --body "<PR URL>"`.
+4. `gh api "repos/$repo/issues/<n>/comments" -f body="<PR URL>"`.
 5. Never merge, never approve, never mark ready a draft you opened as blocked.
 
 ## 9b. Finish — interactive

@@ -15,7 +15,7 @@ built on the domain and not on the first reading of an issue.
 ## What I must be given
 
 - The **issue** verbatim (title, body, acceptance criteria, comments), or its number — I read it with
-  `gh issue view <n> --comments`.
+  `gh api repos/<owner>/<repo>/issues/<n>` and `…/issues/<n>/comments` (REST: cloud sessions block GraphQL, which `gh issue`/`gh pr` use).
 - The **repo** it lives in.
 
 ## The domain in one paragraph
@@ -34,7 +34,7 @@ collect records → an admin verifies → a PDF report is delivered with a Signa
    PICA: `src/domain/PICA.Domain`; in a `Pica.*` library: its model and the source's own documentation
    (e.g. `docs/reverse-engineering.md` where one exists).
 3. **Related history:** `git log -S`/`--grep` for the concept; linked and similar issues
-   (`gh issue list --search`), open PRs touching the same area.
+   (`gh api "search/issues?q=repo:<owner>/<repo>+<term>"`), open PRs touching the same area.
 4. **Other ProjectPICA repos** when the issue crosses one (WebApp screen, message contract, source library):
    read their files with `gh api repos/ProjectPICA/<repo>/contents/<path>` — read-only.
 5. **External rules** only when the issue depends on them (a public API, a regulation) — cite the URL.
