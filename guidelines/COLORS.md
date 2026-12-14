@@ -46,6 +46,18 @@ Used for primary text and dark UI elements.
 | HEX | `#17A2B8` |
 | RGB | `rgb(23, 162, 184)` |
 
+### Call-to-action Orange
+Primary call-to-action buttons (warm orange, white text).
+
+| Mode | HEX | Hover | Text on it | Contrast |
+|------|-----|-------|------------|----------|
+| Light | `#B94E27` | `#A3431F` | `#FFFFFF` | 5.0:1 (hover 6.2:1) |
+| Dark | `#F08A5D` | `#E8734A` | `#1A1A1A` | 7.0:1 (hover 5.8:1) |
+
+Changed on 2026-12-14 from `#E8734A` in light mode: white on it was 3.0:1, below WCAG AA for normal text.
+`#E8734A` stays only as the dark-mode hover. In PICA.WebApp these are `--pica-color-cta`, `--pica-color-cta-hover`
+and `--pica-color-cta-contrast`.
+
 ## Neutral Colors
 
 | Name | HEX | Usage |
@@ -73,6 +85,8 @@ Used for primary text and dark UI elements.
 - Primary Blue on White: Approved
 - White on Primary Blue: Approved
 - Primary Blue on Gray 100: Approved
+- White on Call-to-action Orange `#B94E27`: Approved
+- Avoid: White on `#E8734A` (3.0:1)
 - Avoid: Error Red on Warning Orange
 - Avoid: Low contrast text/background combinations
 
