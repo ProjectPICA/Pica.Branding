@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Pica</title>
+  <rect width="64" height="64" fill="#12263D"/>
+  <path fill="#FFFFFF" d="M18.69 14.99L29.85 20.3L27.13 33.89L22.01 28.25Z"/>
+  <path fill="#4DD0C4" d="M31.15 21.45L38.23 29.04L28.62 34.09Z"/>
+  <path fill="#FFFFFF" d="M39.03 30.31L28.14 36.04L25.46 41.4L33.08 45.22L41.69 37.76Z"/>
+  <path fill="#FFFFFF" d="M40.33 29.5L42.81 36.45L46.12 32.2L44.62 26.17Z"/>
+  <path fill="#F08A5D" d="M46.29 26.69L50.5 29.75L47.44 31.28Z"/>
+  <path fill="#FFFFFF" d="M25.83 37.31L23.86 41.24L13.5 49.01L15.69 42.88Z"/>
+</svg>

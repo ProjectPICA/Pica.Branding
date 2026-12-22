@@ -11,7 +11,7 @@ README.md                    brand overview, palette summary, voice and tone, do
 guidelines/COLORS.md         Magpie palette: light and dark tokens, CSS variables, usage
 guidelines/TYPOGRAPHY.md     font families, type scale
 guidelines/LOGO_USAGE.md     logo versions, clear space, approved backgrounds
-assets/logos/                pica-logo-primary.png (light backgrounds), pica-logo-dark-mode.png (dark backgrounds)
+assets/logos/                pica-logo-* (bird and name), pica-mark-* (bird), pica-tile* (app icon, small sizes)
 assets/icons/, assets/images/  placeholders (.gitkeep)
 templates/dashboard-light-poc.html   static light-mode dashboard proof-of-concept
 LICENSE                      proprietary; referential use only
@@ -32,12 +32,10 @@ None: there is nothing to build. Open `templates/*.html` in a browser to view a 
 ## Conventions
 
 - The guidelines are the single source of brand values; the README only summarises them and links there.
-- Logos: provide SVG + PNG where possible, web-optimised, named `pica-logo-<variant>.<ext>`. Never alter logo
+- Logos: provide SVG + PNG where possible, web-optimised, named `pica-<logo|mark|tile>-<variant>.<ext>`. Never alter logo
   proportions or colours.
 - Colours are named tokens (Cloud Mist, Deep Teal, …) with HEX values for light and dark mode; keep both modes in
   step and meet WCAG AA contrast.
-- `assets/logos/IMG_0784.PNG` is an unnamed source image; rename it or remove it once its use is known rather than
-  referencing it.
 
 ## Commit hygiene
 
