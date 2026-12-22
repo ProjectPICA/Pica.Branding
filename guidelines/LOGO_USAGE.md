@@ -12,7 +12,7 @@ flowchart TD
   Q{"Where does it go?"}
   Q -->|"Next to nothing else"| LOGO{"Background"}
   Q -->|"The name Pica already stands beside it"| MARK{"Background"}
-  Q -->|"32 px or smaller, or a browser tab"| SMALL["pica-tile-small.svg"]
+  Q -->|"Smaller than 32 px, or a browser tab"| SMALL["pica-tile-small.svg"]
   Q -->|"App icon, avatar"| ICON["pica-tile.svg<br/>pica-app-icon.svg when the system cuts the shape"]
   LOGO -->|"White or light"| L1["pica-logo-on-light.svg"]
   LOGO -->|"Ink or dark"| L2["pica-logo-on-ink.svg"]
