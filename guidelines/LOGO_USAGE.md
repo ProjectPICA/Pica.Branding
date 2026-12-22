@@ -29,10 +29,10 @@ Optimized for dark interfaces using the Magpie Palette:
 - `assets/logos/pica-logo-dark-mode.png` - Full color dark mode variant
 
 The dark mode logo features the Pica magpie with:
-- Deep indigo/blue body tones aligned with Royal Indigo (#2E3192)
+- Deep indigo/blue body tones
 - Iridescent teal belly accent aligned with Iridescent Teal (#005F6B)
 - Subtle cyan glow effect for depth on dark backgrounds
-- Optimized for Deep Obsidian (#0D0D0D) and Midnight Charcoal (#1A1A1B) backgrounds
+- Optimized for ink (#12263D, #0F1E2E) and the dark surfaces (#0B1520, #132130)
 
 **Usage**: Use this version exclusively on dark mode interfaces to maintain visual consistency with the Magpie Palette color system.
 
@@ -68,8 +68,8 @@ To ensure legibility, the logo should not be displayed smaller than:
 When using the Magpie Palette dark theme:
 | Background | Logo Version |
 |------------|--------------|
-| Deep Obsidian (#0D0D0D) | `pica-logo-dark-mode.png` |
-| Midnight Charcoal (#1A1A1B) | `pica-logo-dark-mode.png` |
+| Ink (#12263D) and the dark page background (#0B1520) | `pica-logo-dark-mode.png` |
+| Dark work surface (#132130) | `pica-logo-dark-mode.png` |
 
 ### Backgrounds to Avoid
 - Busy patterns that reduce legibility
