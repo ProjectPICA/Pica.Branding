@@ -2,12 +2,20 @@
 
 ## Font Families
 
-### Primary Font: Inter
-Inter is our primary typeface for both headings and body text. It offers excellent readability across all sizes and devices.
+### Headings: Schibsted Grotesk
+Page titles, card titles and large figures. A newspaper face: matter-of-fact, with a character of its own.
 
 **Font Stack:**
 ```css
-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+font-family: 'Schibsted Grotesk Variable', 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+```
+
+### Text: Inter
+Everything that is read or operated: body text, tables, labels, buttons.
+
+**Font Stack:**
+```css
+font-family: 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
 ```
 
 ### Monospace Font: JetBrains Mono
@@ -17,6 +25,13 @@ Used for code snippets, technical content, and data displays.
 ```css
 font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Monaco', monospace;
 ```
+
+Both fonts and the outlined Material icons are served by the application itself. Never load them from Google: it
+sends every visitor's IP address to a third party.
+
+## Icons
+
+Material Icons, outlined. An icon next to a word is decoration; an icon without a word needs an accessible name.
 
 ## Type Scale
 
@@ -50,7 +65,8 @@ font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Monaco', monospace;
 /* Typography Variables */
 :root {
   /* Font Families */
-  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Schibsted Grotesk Variable', 'Inter Variable', sans-serif;
+  --font-primary: 'Inter Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
 
   /* Font Sizes */

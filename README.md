@@ -33,11 +33,11 @@ Pica is a modern platform designed to deliver exceptional user experiences. Our 
 
 ### Guidelines
 - [Color Palette](guidelines/COLORS.md) - Magpie Palette for light and dark modes
-- [Typography](guidelines/TYPOGRAPHY.md) - Font families, type scale, and best practices
+- [Typography](guidelines/TYPOGRAPHY.md) - Font families, type scale, icons, and best practices
 - [Logo Usage](guidelines/LOGO_USAGE.md) - Logo versions, clear space, and usage rules
 
 ### Templates
-- [Light Mode Dashboard POC](templates/dashboard-light-poc.html)
+- [Light Mode Dashboard POC](templates/dashboard-light-poc.html) - the first sketch; shows the palette before December 2026
 
 ## Voice and Tone
 
@@ -55,29 +55,20 @@ Pica is a modern platform designed to deliver exceptional user experiences. Our 
 
 ## Visual Identity
 
-### The Magpie Palette
+### The Magpie palette
 
-Our color system is inspired by the magpie's distinctive plumage, available in both light and dark modes.
+Ink frames the page, white holds the work, teal marks data and selection, terracotta marks the one main action.
 
-#### Light Mode
-| Element | Color | HEX |
-|---------|-------|-----|
-| Primary Base | Cloud Mist | `#F8F9FC` |
-| Secondary Base | Feather Gray | `#FFFFFF` |
-| Accent 1 | Deep Teal | `#00838F` |
-| Accent 2 | Vivid Indigo | `#3F51B5` |
-| Text Primary | Obsidian Ink | `#1A1A2E` |
+| Role | Light | Dark |
+|------|-------|------|
+| Ink (navigation, sign-in panel) | `#12263D` | `#0F1E2E` |
+| Page background | `#F5F7FA` | `#0B1520` |
+| Work surface | `#FFFFFF` | `#132130` |
+| Deep Teal (selection, data) | `#00838F` | `#35B5AB` |
+| Terracotta (the main action) | `#B94E27` | `#F08A5D` |
+| Text | `#14202E` | `#EDF2F7` |
 
-#### Dark Mode
-| Element | Color | HEX |
-|---------|-------|-----|
-| Primary Base | Deep Obsidian | `#0D0D0D` |
-| Secondary Base | Midnight Charcoal | `#1A1A1B` |
-| Accent 1 | Iridescent Teal | `#005F6B` |
-| Accent 2 | Royal Indigo | `#2E3192` |
-| Text | Cloud White | `#F2F2F2` |
-
-For complete color specifications, CSS variables, and usage guidelines, see the [Color Palette documentation](guidelines/COLORS.md).
+All roles, values and rules: [Colours](guidelines/COLORS.md).
 
 ### Logo Variants
 
