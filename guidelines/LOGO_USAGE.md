@@ -1,109 +1,52 @@
-# Pica Logo Usage Guidelines
+# Pica logo
 
-## Logo Versions
+A magpie in flight, cut into plots of land. Pica is Latin for magpie, the bird that collects; the cuts are the parcel
+lines of the cadastral map. One wing feather is teal, the beak is terracotta, the rest is ink or white.
 
-### Primary Logo (Light Mode)
-The primary Pica logo should be used in most contexts on light backgrounds. Available in:
-- `assets/logos/pica-logo-primary.svg` - Full color (vector)
-- `assets/logos/pica-logo-primary.png` - Full color (raster)
+![Pica logo](../assets/logos/pica-logo-on-light.svg)
 
-The primary logo features the Pica magpie with:
-- Deep indigo/blue body and wings aligned with Pica Dark (#1A1A2E)
-- Clean white belly for contrast
-- Gradient tail feathers transitioning from indigo to cyan
-- Optimized for white (#FFFFFF) and light gray (Gray 100 #F8F9FA) backgrounds
+## Which file when
 
-**Usage**: Use this version for light mode interfaces, print materials, and standard brand applications.
-
-### Monochrome Versions
-For single-color applications:
-- `assets/logos/pica-logo-white.svg` - White version for dark backgrounds
-- `assets/logos/pica-logo-black.svg` - Black version for light backgrounds
-
-### Icon Only
-For small spaces or app icons:
-- `assets/logos/pica-icon.svg` - Icon mark only
-
-### Dark Mode Version
-Optimized for dark interfaces using the Magpie Palette:
-- `assets/logos/pica-logo-dark-mode.png` - Full color dark mode variant
-
-The dark mode logo features the Pica magpie with:
-- Deep indigo/blue body tones
-- Iridescent teal belly accent aligned with Iridescent Teal (#005F6B)
-- Subtle cyan glow effect for depth on dark backgrounds
-- Optimized for ink (#12263D, #0F1E2E) and the dark surfaces (#0B1520, #132130)
-
-**Usage**: Use this version exclusively on dark mode interfaces to maintain visual consistency with the Magpie Palette color system.
-
-## Clear Space
-
-Always maintain adequate clear space around the logo to ensure visibility and impact.
-
-```
-Minimum clear space = Height of logo × 0.25 on all sides
+```mermaid
+flowchart TD
+  Q{"Where does it go?"}
+  Q -->|"Next to nothing else"| LOGO{"Background"}
+  Q -->|"The name Pica already stands beside it"| MARK{"Background"}
+  Q -->|"Smaller than 32 px, or a browser tab"| SMALL["pica-tile-small.svg"]
+  Q -->|"App icon, avatar"| ICON["pica-tile.svg<br/>pica-app-icon.svg when the system cuts the shape"]
+  LOGO -->|"White or light"| L1["pica-logo-on-light.svg"]
+  LOGO -->|"Ink or dark"| L2["pica-logo-on-ink.svg"]
+  MARK -->|"White or light"| M1["pica-mark-on-light.svg"]
+  MARK -->|"Ink or dark"| M2["pica-mark-on-ink.svg"]
+  Q -->|"One colour only: stamp, engraving, fax"| MONO["pica-mark-black.svg<br/>pica-mark-white.svg"]
 ```
 
-## Minimum Size
+All files are in `assets/logos/`. SVG is the source; `pica-logo-on-light`, `pica-logo-on-ink` and `pica-tile` also
+exist as PNG for places that do not take SVG.
 
-To ensure legibility, the logo should not be displayed smaller than:
-- **Full logo**: 100px width (digital) / 25mm (print)
-- **Icon only**: 24px (digital) / 6mm (print)
+## Colours
 
-## Background Usage
+| Part | On light | On ink |
+|---|---|---|
+| Bird, name | Ink `#12263D` | White `#FFFFFF` |
+| Wing feather | Deep Teal `#00838F` | `#4DD0C4` |
+| Beak | Terracotta `#B94E27` | `#F08A5D` |
+| Tile | | Ink `#12263D` |
 
-### Approved Backgrounds
-- White or light neutral backgrounds (Gray 100) - Use primary logo
-- Pica Blue background - Use white logo
-- Dark backgrounds (Magpie Palette) - Use dark mode logo
-- Photography (ensure sufficient contrast)
+The gaps between the parts are open, so the background shows through.
 
-### Light Mode Specific
-| Background | Logo Version |
-|------------|--------------|
-| White (#FFFFFF) | `pica-logo-primary.png` |
-| Gray 100 (#F8F9FA) | `pica-logo-primary.png` |
+## Size and space
 
-### Dark Mode Specific
-When using the Magpie Palette dark theme:
-| Background | Logo Version |
-|------------|--------------|
-| Ink (#12263D) and the dark page background (#0B1520) | `pica-logo-dark-mode.png` |
-| Dark work surface (#132130) | `pica-logo-dark-mode.png` |
+- Keep a quarter of the logo's height free on every side.
+- The full bird: at least 32 px (8 mm in print). Smaller: `pica-tile-small.svg`, which has one body, wider gaps and a
+  larger beak. It stays readable at 16 px.
+- `pica-app-icon.svg` has no rounded corners and keeps the bird inside the middle 80% circle, so Android can cut it.
 
-### Backgrounds to Avoid
-- Busy patterns that reduce legibility
-- Colors that clash with brand colors
-- Low-contrast situations
+## Do not
 
-## Logo Don'ts
+- Stretch, rotate, mirror or recolour it, or add shadows, glows or outlines.
+- Put the light version on dark or the dark version on light.
+- Put it on a photo or on the parcel motif where a line runs through the bird.
+- Use the logos from before December 2026: the chick with headphones and the illustrated magpie.
 
-- Do not stretch or distort the logo
-- Do not rotate the logo
-- Do not change logo colors outside of approved versions
-- Do not add effects (shadows, gradients, outlines)
-- Do not place the logo on low-contrast backgrounds
-- Do not crop or partially obscure the logo
-- Do not rearrange logo elements
-- Do not use outdated logo versions
-
-## Co-Branding
-
-When using the Pica logo alongside partner logos:
-- Maintain equal visual weight
-- Use appropriate clear space between logos
-- Separate with a vertical line if needed
-- Ensure both logos are clearly legible
-
-## File Formats
-
-| Format | Use Case |
-|--------|----------|
-| SVG | Web, digital applications (preferred) |
-| PNG | Digital when SVG not supported |
-| PDF | Print materials |
-| EPS | Professional print production |
-
-## Download
-
-All logo files are available in the `assets/logos/` directory. Contact the brand team for additional formats or special requests.
+The name is set in Schibsted Grotesk Bold and is drawn as outlines in the files; never retype it.

@@ -72,10 +72,13 @@ All roles, values and rules: [Colours](guidelines/COLORS.md).
 
 ### Logo Variants
 
-| Mode | File | Usage |
+| Version | File | Use |
 |------|------|-------|
-| Light | `assets/logos/pica-logo-primary.png` | White/light backgrounds |
-| Dark | `assets/logos/pica-logo-dark-mode.png` | Dark backgrounds |
+| Logo with name, light | `assets/logos/pica-logo-on-light.svg` | White and light backgrounds |
+| Logo with name, dark | `assets/logos/pica-logo-on-ink.svg` | Ink and dark backgrounds |
+| Bird only | `assets/logos/pica-mark-on-light.svg`, `pica-mark-on-ink.svg` | Where the name already stands beside it |
+| Tile | `assets/logos/pica-tile.svg`, `pica-tile-small.svg` below 32 px | Avatar, browser tab |
+| App icon | `assets/logos/pica-app-icon.svg` | Where the system cuts the shape itself |
 
 For detailed logo usage rules, clear space requirements, and approved backgrounds, see the [Logo Usage documentation](guidelines/LOGO_USAGE.md).
 
